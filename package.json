@@ -1,0 +1,11 @@
+{
+  "name": "serial-ripist-image-processor",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@techstark/opencv-js": "^4.10.0-release.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
